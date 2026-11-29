@@ -1,4 +1,14 @@
 [ {
+  "topicId" : "ia-bolha",
+  "cardId" : "20261125-ia-bolha",
+  "slug" : "acoes-de-ia-e-big-techs-rali-perde-folego",
+  "status" : "PUBLICADO",
+  "title" : "Ações de IA e big techs: por que o rali perdeu fôlego",
+  "createdAt" : "2026-11-25T19:56:07.340262239Z",
+  "publishedAt" : "2026-11-25T19:56:07.340262239Z",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/acoes-de-ia-e-big-techs-rali-perde-folego.html",
+  "reasons" : [ ]
+}, {
   "topicId" : "ipo-ofertas",
   "cardId" : "20261125-ipo-ofertas",
   "slug" : "ipos-e-ofertas-na-bolsa-dados-2025-2026",
@@ -29,16 +39,6 @@
   "url" : "/calculadora-juros-compostos/noticias/2026/11/pib-eua-revisado-4-3-recessao-impacto-ibovespa.html",
   "reasons" : [ ]
 }, {
-  "topicId" : "ia-bolha",
-  "cardId" : "20261125-ia-bolha",
-  "slug" : "acoes-de-ia-e-big-techs-rali-perde-folego",
-  "status" : "PUBLICADO",
-  "title" : "Ações de IA e big techs: por que o rali perdeu fôlego",
-  "createdAt" : "2026-11-25T19:56:07.340262239Z",
-  "publishedAt" : "2026-11-25T19:56:07.340262239Z",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/acoes-de-ia-e-big-techs-rali-perde-folego.html",
-  "reasons" : [ ]
-}, {
   "topicId" : "bradesco",
   "cardId" : "20261124-bradesco",
   "slug" : "bradesco-ceo-ajuste-fiscal-lucro-3t26-bbdc4",
@@ -47,6 +47,16 @@
   "createdAt" : "2026-11-24T17:19:53.457767709Z",
   "publishedAt" : "2026-11-24T17:19:53.457767709Z",
   "url" : "/calculadora-juros-compostos/noticias/2026/11/bradesco-ceo-ajuste-fiscal-lucro-3t26-bbdc4.html",
+  "reasons" : [ ]
+}, {
+  "topicId" : "wall-street",
+  "cardId" : "20261124-wall-street",
+  "slug" : "wall-street-cai-nvidia-ia-impacto-ibovespa",
+  "status" : "PUBLICADO",
+  "title" : "Wall Street cai com Nvidia e IA: o que muda no Ibovespa",
+  "createdAt" : "2026-11-24T16:15:12.107420798Z",
+  "publishedAt" : "2026-11-24T16:15:12.107420798Z",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/wall-street-cai-nvidia-ia-impacto-ibovespa.html",
   "reasons" : [ ]
 }, {
   "topicId" : "dividendos",
@@ -59,14 +69,14 @@
   "url" : "/calculadora-juros-compostos/noticias/2026/11/dividendos-petrobras-irrf-jcp-data-com.html",
   "reasons" : [ ]
 }, {
-  "topicId" : "wall-street",
-  "cardId" : "20261124-wall-street",
-  "slug" : "wall-street-cai-nvidia-ia-impacto-ibovespa",
+  "topicId" : "bitcoin",
+  "cardId" : "20261124-bitcoin",
+  "slug" : "bitcoin-pf-lavagem-regras-bcb-nivel-us-90-mil",
   "status" : "PUBLICADO",
-  "title" : "Wall Street cai com Nvidia e IA: o que muda no Ibovespa",
-  "createdAt" : "2026-11-24T16:15:12.107420798Z",
-  "publishedAt" : "2026-11-24T16:15:12.107420798Z",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/wall-street-cai-nvidia-ia-impacto-ibovespa.html",
+  "title" : "Bitcoin: PF mira lavagem, BCB aperta regras e os US$ 90 mil",
+  "createdAt" : "2026-11-24T13:35:38.688974507Z",
+  "publishedAt" : "2026-11-24T13:35:38.688974507Z",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/bitcoin-pf-lavagem-regras-bcb-nivel-us-90-mil.html",
   "reasons" : [ ]
 }, {
   "topicId" : "ifix",
@@ -87,16 +97,6 @@
   "createdAt" : "2026-11-24T13:35:38.688974507Z",
   "publishedAt" : "2026-11-24T13:35:38.688974507Z",
   "url" : "/calculadora-juros-compostos/noticias/2026/11/ipos-e-ofertas-na-bolsa-compass-follow-ons-regime-facil.html",
-  "reasons" : [ ]
-}, {
-  "topicId" : "bitcoin",
-  "cardId" : "20261124-bitcoin",
-  "slug" : "bitcoin-pf-lavagem-regras-bcb-nivel-us-90-mil",
-  "status" : "PUBLICADO",
-  "title" : "Bitcoin: PF mira lavagem, BCB aperta regras e os US$ 90 mil",
-  "createdAt" : "2026-11-24T13:35:38.688974507Z",
-  "publishedAt" : "2026-11-24T13:35:38.688974507Z",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/bitcoin-pf-lavagem-regras-bcb-nivel-us-90-mil.html",
   "reasons" : [ ]
 }, {
   "topicId" : "boj",
@@ -139,16 +139,6 @@
   "url" : "/calculadora-juros-compostos/noticias/2026/11/cdb-lci-lca-poupanca-como-simular-rendimento.html",
   "reasons" : [ ]
 }, {
-  "topicId" : "vale",
-  "cardId" : "20261123-vale",
-  "slug" : "vale-mina-de-viga-dividendos-producao-de-minerio",
-  "status" : "PUBLICADO",
-  "title" : "Vale: mina de Viga, dividendos e produção de minério",
-  "createdAt" : "2026-11-24T00:05:01.052901491Z",
-  "publishedAt" : "2026-11-24T00:05:01.052901491Z",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/vale-mina-de-viga-dividendos-producao-de-minerio.html",
-  "reasons" : [ ]
-}, {
   "topicId" : "treasuries",
   "cardId" : "20261123-treasuries",
   "slug" : "treasuries-juros-longos-efeitos-ifix-dolar",
@@ -159,44 +149,24 @@
   "url" : null,
   "reasons" : [ "1-estrutura: 1273 palavras (aceito: 700 a 1100)" ]
 }, {
-  "topicId" : "guerra",
-  "cardId" : "20261123-guerra",
-  "slug" : "guerras-e-conflitos-impacto-petr4-prio3",
+  "topicId" : "vale",
+  "cardId" : "20261123-vale",
+  "slug" : "vale-mina-de-viga-dividendos-producao-de-minerio",
   "status" : "PUBLICADO",
-  "title" : "Guerras e conflitos: o que muda para PETR4 e PRIO3",
-  "createdAt" : "2026-11-23T22:46:15.970328946Z",
-  "publishedAt" : "2026-11-23T22:46:15.970328946Z",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/guerras-e-conflitos-impacto-petr4-prio3.html",
+  "title" : "Vale: mina de Viga, dividendos e produção de minério",
+  "createdAt" : "2026-11-24T00:05:01.052901491Z",
+  "publishedAt" : "2026-11-24T00:05:01.052901491Z",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/vale-mina-de-viga-dividendos-producao-de-minerio.html",
   "reasons" : [ ]
 }, {
-  "topicId" : "ibovespa",
-  "cardId" : "20261123-ibovespa",
-  "slug" : "ibovespa-cai-095-e-perde-165-mil-pontos-com-fiscal",
-  "status" : "REJEITADO",
-  "title" : "Ibovespa cai 0,95% e perde os 165 mil pontos com fiscal",
-  "createdAt" : "2026-11-23T22:46:15.970328946Z",
-  "publishedAt" : null,
-  "url" : null,
-  "reasons" : [ "3-conformidade: linguagem de recomendação ou promessa: vai subir", "6-revisao: \"O número está dentro do intervalo de tolerância da meta, fixada em 3,00% com banda de 1,50% a 4,50%, mas ainda acima do centro.\": Contradiz os próprios dados citados no parágrafo: o IPCA …" ]
-}, {
-  "topicId" : "petroleo",
-  "cardId" : "20261123-petroleo",
-  "slug" : "petroleo-recua-diplomacia-efeito-petr4-prio3",
-  "status" : "REJEITADO",
-  "title" : "Petróleo recua com trégua diplomática: o efeito em PETR4 e PRIO3",
-  "createdAt" : "2026-11-23T22:46:15.970328946Z",
-  "publishedAt" : null,
-  "url" : null,
-  "reasons" : [ "1-estrutura: 1126 palavras (aceito: 700 a 1100)" ]
-}, {
-  "topicId" : "agro",
-  "cardId" : "20261123-agro",
-  "slug" : "agronegocio-e-soja-safra-2026-e-investimentos",
+  "topicId" : "petrobras",
+  "cardId" : "20261123-petrobras",
+  "slug" : "petrobras-cai-3-petroleo-braskem-plano-de-negocios",
   "status" : "PUBLICADO",
-  "title" : "Agronegócio e soja: guia da safra recorde e dos investimentos",
+  "title" : "Petrobras cai mais de 3%: petróleo, Braskem e plano de negócios",
   "createdAt" : "2026-11-23T22:46:15.970328946Z",
   "publishedAt" : "2026-11-23T22:46:15.970328946Z",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/agronegocio-e-soja-safra-2026-e-investimentos.html",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/petrobras-cai-3-petroleo-braskem-plano-de-negocios.html",
   "reasons" : [ ]
 }, {
   "topicId" : "dolar",
@@ -209,15 +179,45 @@
   "url" : "/calculadora-juros-compostos/noticias/2026/11/dolar-testa-r-6-fecha-em-queda-e-o-que-muda-no-bolso.html",
   "reasons" : [ ]
 }, {
-  "topicId" : "petrobras",
-  "cardId" : "20261123-petrobras",
-  "slug" : "petrobras-cai-3-petroleo-braskem-plano-de-negocios",
+  "topicId" : "ibovespa",
+  "cardId" : "20261123-ibovespa",
+  "slug" : "ibovespa-cai-095-e-perde-165-mil-pontos-com-fiscal",
+  "status" : "REJEITADO",
+  "title" : "Ibovespa cai 0,95% e perde os 165 mil pontos com fiscal",
+  "createdAt" : "2026-11-23T22:46:15.970328946Z",
+  "publishedAt" : null,
+  "url" : null,
+  "reasons" : [ "3-conformidade: linguagem de recomendação ou promessa: vai subir", "6-revisao: \"O número está dentro do intervalo de tolerância da meta, fixada em 3,00% com banda de 1,50% a 4,50%, mas ainda acima do centro.\": Contradiz os próprios dados citados no parágrafo: o IPCA …" ]
+}, {
+  "topicId" : "guerra",
+  "cardId" : "20261123-guerra",
+  "slug" : "guerras-e-conflitos-impacto-petr4-prio3",
   "status" : "PUBLICADO",
-  "title" : "Petrobras cai mais de 3%: petróleo, Braskem e plano de negócios",
+  "title" : "Guerras e conflitos: o que muda para PETR4 e PRIO3",
   "createdAt" : "2026-11-23T22:46:15.970328946Z",
   "publishedAt" : "2026-11-23T22:46:15.970328946Z",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/petrobras-cai-3-petroleo-braskem-plano-de-negocios.html",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/guerras-e-conflitos-impacto-petr4-prio3.html",
   "reasons" : [ ]
+}, {
+  "topicId" : "agro",
+  "cardId" : "20261123-agro",
+  "slug" : "agronegocio-e-soja-safra-2026-e-investimentos",
+  "status" : "PUBLICADO",
+  "title" : "Agronegócio e soja: guia da safra recorde e dos investimentos",
+  "createdAt" : "2026-11-23T22:46:15.970328946Z",
+  "publishedAt" : "2026-11-23T22:46:15.970328946Z",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/agronegocio-e-soja-safra-2026-e-investimentos.html",
+  "reasons" : [ ]
+}, {
+  "topicId" : "petroleo",
+  "cardId" : "20261123-petroleo",
+  "slug" : "petroleo-recua-diplomacia-efeito-petr4-prio3",
+  "status" : "REJEITADO",
+  "title" : "Petróleo recua com trégua diplomática: o efeito em PETR4 e PRIO3",
+  "createdAt" : "2026-11-23T22:46:15.970328946Z",
+  "publishedAt" : null,
+  "url" : null,
+  "reasons" : [ "1-estrutura: 1126 palavras (aceito: 700 a 1100)" ]
 }, {
   "topicId" : "treasuries",
   "cardId" : "20261123-treasuries",
@@ -239,16 +239,6 @@
   "url" : "/calculadora-juros-compostos/noticias/2026/11/sancoes-economicas-ira-russia-petroleo-petr4.html",
   "reasons" : [ ]
 }, {
-  "topicId" : "renda-fixa",
-  "cardId" : "20261122-renda-fixa",
-  "slug" : "renda-fixa-cdb-lci-lca-poupanca-juros-compostos",
-  "status" : "REJEITADO",
-  "title" : "Renda fixa: CDB, LCI, LCA e poupança com juros compostos",
-  "createdAt" : "2026-11-22T22:06:56.343812597Z",
-  "publishedAt" : null,
-  "url" : null,
-  "reasons" : [ "2-numeros: números sem lastro nos dados: 100, 181" ]
-}, {
   "topicId" : "eleicoes",
   "cardId" : "20261122-eleicoes",
   "slug" : "eleicoes-risco-politico-como-afeta-investimentos",
@@ -257,16 +247,6 @@
   "createdAt" : "2026-11-22T22:06:56.343812597Z",
   "publishedAt" : "2026-11-22T22:06:56.343812597Z",
   "url" : "/calculadora-juros-compostos/noticias/2026/11/eleicoes-risco-politico-como-afeta-investimentos.html",
-  "reasons" : [ ]
-}, {
-  "topicId" : "fed",
-  "cardId" : "20261122-fed",
-  "slug" : "fed-juros-eua-guia-completo-efeitos-investimentos-2",
-  "status" : "PUBLICADO",
-  "title" : "Fed e juros nos EUA: guia completo e efeitos nos investimentos",
-  "createdAt" : "2026-11-22T22:06:56.343812597Z",
-  "publishedAt" : "2026-11-22T22:06:56.343812597Z",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/fed-juros-eua-guia-completo-efeitos-investimentos-2.html",
   "reasons" : [ ]
 }, {
   "topicId" : "treasuries",
@@ -279,6 +259,36 @@
   "url" : null,
   "reasons" : [ "6-revisao: \"O FMI destacou que a alta dos rendimentos soberanos do G7 aumenta os custos de financiamento e eleva os riscos fiscais.\": Os dados fornecidos apenas indicam que, segundo o FMI, entre feve…" ]
 }, {
+  "topicId" : "fed",
+  "cardId" : "20261122-fed",
+  "slug" : "fed-juros-eua-guia-completo-efeitos-investimentos-2",
+  "status" : "PUBLICADO",
+  "title" : "Fed e juros nos EUA: guia completo e efeitos nos investimentos",
+  "createdAt" : "2026-11-22T22:06:56.343812597Z",
+  "publishedAt" : "2026-11-22T22:06:56.343812597Z",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/fed-juros-eua-guia-completo-efeitos-investimentos-2.html",
+  "reasons" : [ ]
+}, {
+  "topicId" : "renda-fixa",
+  "cardId" : "20261122-renda-fixa",
+  "slug" : "renda-fixa-cdb-lci-lca-poupanca-juros-compostos",
+  "status" : "REJEITADO",
+  "title" : "Renda fixa: CDB, LCI, LCA e poupança com juros compostos",
+  "createdAt" : "2026-11-22T22:06:56.343812597Z",
+  "publishedAt" : null,
+  "url" : null,
+  "reasons" : [ "2-numeros: números sem lastro nos dados: 100, 181" ]
+}, {
+  "topicId" : "china",
+  "cardId" : "20261122-china",
+  "slug" : "china-economia-chinesa-investimentos-2",
+  "status" : "REJEITADO",
+  "title" : "China e economia chinesa: como afeta seus investimentos",
+  "createdAt" : "2026-11-22T21:50:04.803600556Z",
+  "publishedAt" : null,
+  "url" : null,
+  "reasons" : [ "1-estrutura: 642 palavras (aceito: 700 a 1100)", "2-numeros: números sem lastro nos dados: 400", "5-links: nenhum link interno" ]
+}, {
   "topicId" : "tarifas",
   "cardId" : "20261122-tarifas",
   "slug" : "tarifas-dos-eua-guerra-comercial-wege3-embr3-dolar",
@@ -287,16 +297,6 @@
   "createdAt" : "2026-11-22T21:50:04.803600556Z",
   "publishedAt" : "2026-11-22T21:50:04.803600556Z",
   "url" : "/calculadora-juros-compostos/noticias/2026/11/tarifas-dos-eua-guerra-comercial-wege3-embr3-dolar.html",
-  "reasons" : [ ]
-}, {
-  "topicId" : "inflacao-global",
-  "cardId" : "20261122-inflacao-global",
-  "slug" : "inflacao-nos-eua-e-no-mundo-o-que-muda-para-ibov-e-usd",
-  "status" : "PUBLICADO",
-  "title" : "Inflação nos EUA e no mundo: o que muda para IBOV e USD",
-  "createdAt" : "2026-11-22T21:50:04.803600556Z",
-  "publishedAt" : "2026-11-22T21:50:04.803600556Z",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/inflacao-nos-eua-e-no-mundo-o-que-muda-para-ibov-e-usd.html",
   "reasons" : [ ]
 }, {
   "topicId" : "fed",
@@ -309,15 +309,15 @@
   "url" : null,
   "reasons" : [ "2-numeros: números sem lastro nos dados: 3,75", "3-conformidade: linguagem de recomendação ou promessa: garantido" ]
 }, {
-  "topicId" : "china",
-  "cardId" : "20261122-china",
-  "slug" : "china-economia-chinesa-investimentos-2",
-  "status" : "REJEITADO",
-  "title" : "China e economia chinesa: como afeta seus investimentos",
+  "topicId" : "inflacao-global",
+  "cardId" : "20261122-inflacao-global",
+  "slug" : "inflacao-nos-eua-e-no-mundo-o-que-muda-para-ibov-e-usd",
+  "status" : "PUBLICADO",
+  "title" : "Inflação nos EUA e no mundo: o que muda para IBOV e USD",
   "createdAt" : "2026-11-22T21:50:04.803600556Z",
-  "publishedAt" : null,
-  "url" : null,
-  "reasons" : [ "1-estrutura: 642 palavras (aceito: 700 a 1100)", "2-numeros: números sem lastro nos dados: 400", "5-links: nenhum link interno" ]
+  "publishedAt" : "2026-11-22T21:50:04.803600556Z",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/inflacao-nos-eua-e-no-mundo-o-que-muda-para-ibov-e-usd.html",
+  "reasons" : [ ]
 }, {
   "topicId" : "ouro",
   "cardId" : "20261122-ouro",
@@ -329,15 +329,15 @@
   "url" : null,
   "reasons" : [ "6-revisao: \"O investidor precisa apurar os ganhos e pagar o imposto até o último dia útil do mês seguinte à venda.\": Essa afirmação sobre o prazo de pagamento do imposto não está presente nas notas d…" ]
 }, {
-  "topicId" : "china",
-  "cardId" : "20261122-china",
-  "slug" : "china-e-economia-chinesa-como-afeta-seus-investimentos-2",
+  "topicId" : "tarifas",
+  "cardId" : "20261122-tarifas",
+  "slug" : "tarifas-e-guerra-comercial-impactos-para-wege3-embr3-e-dolar",
   "status" : "REJEITADO",
-  "title" : "China e economia chinesa: como afeta seus investimentos",
+  "title" : "Tarifas e guerra comercial: impactos para WEGE3, EMBR3 e dólar",
   "createdAt" : "2026-11-22T21:23:48.904360710Z",
   "publishedAt" : null,
   "url" : null,
-  "reasons" : [ "2-numeros: números sem lastro nos dados: 1.648.327, 400", "3-conformidade: linguagem de recomendação ou promessa: recomendacao de compra" ]
+  "reasons" : [ "5-links: nenhum link interno", "6-revisao: \"Já a WEG, com fábricas locais, pode ter menos exposição direta a tarifas sobre exportações.\": A afirmação de que a WEG tem fábricas locais não consta nos dados fornecidos. É um fato não s…" ]
 }, {
   "topicId" : "fed",
   "cardId" : "20261122-fed",
@@ -349,6 +349,16 @@
   "url" : null,
   "reasons" : [ "1-estrutura: título vazio ou com mais de 65 caracteres", "2-numeros: números sem lastro nos dados: 3,75", "3-conformidade: linguagem de recomendação ou promessa: garantida" ]
 }, {
+  "topicId" : "china",
+  "cardId" : "20261122-china",
+  "slug" : "china-e-economia-chinesa-como-afeta-seus-investimentos-2",
+  "status" : "REJEITADO",
+  "title" : "China e economia chinesa: como afeta seus investimentos",
+  "createdAt" : "2026-11-22T21:23:48.904360710Z",
+  "publishedAt" : null,
+  "url" : null,
+  "reasons" : [ "2-numeros: números sem lastro nos dados: 1.648.327, 400", "3-conformidade: linguagem de recomendação ou promessa: recomendacao de compra" ]
+}, {
   "topicId" : "ouro",
   "cardId" : "20261122-ouro",
   "slug" : "ouro-guia-completo-e-como-afeta-seus-investimentos-2",
@@ -358,16 +368,6 @@
   "publishedAt" : null,
   "url" : null,
   "reasons" : [ "2-numeros: números sem lastro nos dados: 15,5, 5,10" ]
-}, {
-  "topicId" : "tarifas",
-  "cardId" : "20261122-tarifas",
-  "slug" : "tarifas-e-guerra-comercial-impactos-para-wege3-embr3-e-dolar",
-  "status" : "REJEITADO",
-  "title" : "Tarifas e guerra comercial: impactos para WEGE3, EMBR3 e dólar",
-  "createdAt" : "2026-11-22T21:23:48.904360710Z",
-  "publishedAt" : null,
-  "url" : null,
-  "reasons" : [ "5-links: nenhum link interno", "6-revisao: \"Já a WEG, com fábricas locais, pode ter menos exposição direta a tarifas sobre exportações.\": A afirmação de que a WEG tem fábricas locais não consta nos dados fornecidos. É um fato não s…" ]
 }, {
   "topicId" : "inflacao-global",
   "cardId" : "20261122-inflacao-global",
@@ -379,36 +379,6 @@
   "url" : null,
   "reasons" : [ "2-numeros: números sem lastro nos dados: 0,25, 3,75, 4,00" ]
 }, {
-  "topicId" : "tarifas",
-  "cardId" : "20261122-tarifas",
-  "slug" : "tarifas-guerra-comercial-impacto-wege3-embr3-usd-2",
-  "status" : "REJEITADO",
-  "title" : "Tarifas dos EUA: o que muda para WEGE3, EMBR3 e o dólar",
-  "createdAt" : "2026-11-22T21:12:08.337431274Z",
-  "publishedAt" : null,
-  "url" : null,
-  "reasons" : [ "6-revisao: \"A decisão de 20 de fevereiro de 2026 derrubou as tarifas baseadas na IEEPA, mas o governo americano reagiu com novas taxas sob a Seção 122 e manteve as sobretaxas de 25% e 12,5% da Seção …" ]
-}, {
-  "topicId" : "recessao",
-  "cardId" : "20261122-recessao",
-  "slug" : "pib-desacelera-recessao-america-latina-pressiona-b3",
-  "status" : "PUBLICADO",
-  "title" : "PIB desacelera e recessão na América Latina pressiona a B3",
-  "createdAt" : "2026-11-22T21:12:08.337431274Z",
-  "publishedAt" : "2026-11-22T21:12:08.337431274Z",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/pib-desacelera-recessao-america-latina-pressiona-b3.html",
-  "reasons" : [ ]
-}, {
-  "topicId" : "ia-bolha",
-  "cardId" : "20261122-ia-bolha",
-  "slug" : "acoes-ia-big-techs-como-afetam-investimentos",
-  "status" : "PUBLICADO",
-  "title" : "Ações de IA e big techs: como afetam seus investimentos",
-  "createdAt" : "2026-11-22T21:12:08.337431274Z",
-  "publishedAt" : "2026-11-22T21:12:08.337431274Z",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/acoes-ia-big-techs-como-afetam-investimentos.html",
-  "reasons" : [ ]
-}, {
   "topicId" : "ouro",
   "cardId" : "20261122-ouro",
   "slug" : "ouro-guia-completo-como-afeta-investimentos",
@@ -419,14 +389,14 @@
   "url" : null,
   "reasons" : [ "3-conformidade: linguagem de recomendação ou promessa: garantida" ]
 }, {
-  "topicId" : "inflacao-global",
-  "cardId" : "20261122-inflacao-global",
-  "slug" : "inflacao-nos-eua-e-no-mundo-entenda-efeitos-b3-dolar",
+  "topicId" : "dividendos",
+  "cardId" : "20261122-dividendos",
+  "slug" : "dividendos-guia-completo-e-como-afeta-seus-investimentos-2",
   "status" : "PUBLICADO",
-  "title" : "Inflação nos EUA e no mundo: entenda os efeitos para B3 e dólar",
+  "title" : "Dividendos: guia completo e como afeta seus investimentos",
   "createdAt" : "2026-11-22T21:12:08.337431274Z",
   "publishedAt" : "2026-11-22T21:12:08.337431274Z",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/inflacao-nos-eua-e-no-mundo-entenda-efeitos-b3-dolar.html",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/dividendos-guia-completo-e-como-afeta-seus-investimentos-2.html",
   "reasons" : [ ]
 }, {
   "topicId" : "china",
@@ -439,35 +409,45 @@
   "url" : null,
   "reasons" : [ "1-estrutura: 698 palavras (aceito: 700 a 1100)", "2-numeros: números sem lastro nos dados: 400" ]
 }, {
-  "topicId" : "dividendos",
-  "cardId" : "20261122-dividendos",
-  "slug" : "dividendos-guia-completo-e-como-afeta-seus-investimentos-2",
+  "topicId" : "tarifas",
+  "cardId" : "20261122-tarifas",
+  "slug" : "tarifas-guerra-comercial-impacto-wege3-embr3-usd-2",
+  "status" : "REJEITADO",
+  "title" : "Tarifas dos EUA: o que muda para WEGE3, EMBR3 e o dólar",
+  "createdAt" : "2026-11-22T21:12:08.337431274Z",
+  "publishedAt" : null,
+  "url" : null,
+  "reasons" : [ "6-revisao: \"A decisão de 20 de fevereiro de 2026 derrubou as tarifas baseadas na IEEPA, mas o governo americano reagiu com novas taxas sob a Seção 122 e manteve as sobretaxas de 25% e 12,5% da Seção …" ]
+}, {
+  "topicId" : "inflacao-global",
+  "cardId" : "20261122-inflacao-global",
+  "slug" : "inflacao-nos-eua-e-no-mundo-entenda-efeitos-b3-dolar",
   "status" : "PUBLICADO",
-  "title" : "Dividendos: guia completo e como afeta seus investimentos",
+  "title" : "Inflação nos EUA e no mundo: entenda os efeitos para B3 e dólar",
   "createdAt" : "2026-11-22T21:12:08.337431274Z",
   "publishedAt" : "2026-11-22T21:12:08.337431274Z",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/dividendos-guia-completo-e-como-afeta-seus-investimentos-2.html",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/inflacao-nos-eua-e-no-mundo-entenda-efeitos-b3-dolar.html",
   "reasons" : [ ]
 }, {
   "topicId" : "ia-bolha",
   "cardId" : "20261122-ia-bolha",
-  "slug" : "acoes-ia-big-techs-guia-investidor",
-  "status" : "REJEITADO",
-  "title" : "Ações de IA e big techs: o que está em jogo para o investidor",
-  "createdAt" : "2026-11-22T21:05:04.627013Z",
-  "publishedAt" : null,
-  "url" : null,
-  "reasons" : [ "5-links: nenhum link interno" ]
+  "slug" : "acoes-ia-big-techs-como-afetam-investimentos",
+  "status" : "PUBLICADO",
+  "title" : "Ações de IA e big techs: como afetam seus investimentos",
+  "createdAt" : "2026-11-22T21:12:08.337431274Z",
+  "publishedAt" : "2026-11-22T21:12:08.337431274Z",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/acoes-ia-big-techs-como-afetam-investimentos.html",
+  "reasons" : [ ]
 }, {
-  "topicId" : "fed",
-  "cardId" : "20261122-fed",
-  "slug" : "fed-juros-eua-decisoes-projecoes-efeitos-brasil",
-  "status" : "REJEITADO",
-  "title" : "Fed e juros nos EUA: decisões, projeções e efeitos no Brasil",
-  "createdAt" : "2026-11-22T21:05:04.627013Z",
-  "publishedAt" : null,
-  "url" : null,
-  "reasons" : [ "2-numeros: números sem lastro nos dados: 0,25, 3,75" ]
+  "topicId" : "recessao",
+  "cardId" : "20261122-recessao",
+  "slug" : "pib-desacelera-recessao-america-latina-pressiona-b3",
+  "status" : "PUBLICADO",
+  "title" : "PIB desacelera e recessão na América Latina pressiona a B3",
+  "createdAt" : "2026-11-22T21:12:08.337431274Z",
+  "publishedAt" : "2026-11-22T21:12:08.337431274Z",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/pib-desacelera-recessao-america-latina-pressiona-b3.html",
+  "reasons" : [ ]
 }, {
   "topicId" : "china",
   "cardId" : "20261122-china",
@@ -489,6 +469,16 @@
   "url" : null,
   "reasons" : [ "6-revisao: \"Chile e Argentina são exemplos recentes de como a recessão afeta a confiança de empresários e consumidores.\": Os dados fornecidos não confirmam que o Chile esteja em recessão. A fonte do …" ]
 }, {
+  "topicId" : "ia-bolha",
+  "cardId" : "20261122-ia-bolha",
+  "slug" : "acoes-ia-big-techs-guia-investidor",
+  "status" : "REJEITADO",
+  "title" : "Ações de IA e big techs: o que está em jogo para o investidor",
+  "createdAt" : "2026-11-22T21:05:04.627013Z",
+  "publishedAt" : null,
+  "url" : null,
+  "reasons" : [ "5-links: nenhum link interno" ]
+}, {
   "topicId" : "inflacao-global",
   "cardId" : "20261122-inflacao-global",
   "slug" : "inflacao-nos-eua-e-no-mundo-efeitos-ibov-usd",
@@ -498,6 +488,66 @@
   "publishedAt" : null,
   "url" : null,
   "reasons" : [ "3-conformidade: linguagem de recomendação ou promessa: garantido" ]
+}, {
+  "topicId" : "fed",
+  "cardId" : "20261122-fed",
+  "slug" : "fed-juros-eua-decisoes-projecoes-efeitos-brasil",
+  "status" : "REJEITADO",
+  "title" : "Fed e juros nos EUA: decisões, projeções e efeitos no Brasil",
+  "createdAt" : "2026-11-22T21:05:04.627013Z",
+  "publishedAt" : null,
+  "url" : null,
+  "reasons" : [ "2-numeros: números sem lastro nos dados: 0,25, 3,75" ]
+}, {
+  "topicId" : "recessao",
+  "cardId" : "20261122-recessao",
+  "slug" : "pib-brasileiro-desacelera-america-latina-recessao",
+  "status" : "REJEITADO",
+  "title" : "PIB brasileiro desacelera e América Latina vê riscos de recessão",
+  "createdAt" : "2026-11-22T17:39:57.883566284Z",
+  "publishedAt" : null,
+  "url" : null,
+  "reasons" : [ "1-estrutura: 664 palavras (aceito: 700 a 1100)" ]
+}, {
+  "topicId" : "ia-bolha",
+  "cardId" : "20261122-ia-bolha",
+  "slug" : "acoes-ia-big-techs-rali-impacto-investidor",
+  "status" : "REJEITADO",
+  "title" : "Ações de IA e big techs: o rali e o que ele muda no seu bolso",
+  "createdAt" : "2026-11-22T17:39:57.883566284Z",
+  "publishedAt" : null,
+  "url" : null,
+  "reasons" : [ "2-numeros: números sem lastro nos dados: 3,75" ]
+}, {
+  "topicId" : "fed",
+  "cardId" : "20261122-fed",
+  "slug" : "fed-juros-eua-efeitos-investimentos",
+  "status" : "REJEITADO",
+  "title" : "Fed e juros nos EUA: guia e efeitos nos investimentos",
+  "createdAt" : "2026-11-22T17:39:57.883566284Z",
+  "publishedAt" : null,
+  "url" : null,
+  "reasons" : [ "6-revisao: \"O mercado de apostas Kalshi precificava 89,1% de chance de elevação em novembro de 2026\": A chance de elevação refere-se à reunião de dezembro de 2026, conforme a notícia da EconoTimes e …" ]
+}, {
+  "topicId" : "petroleo",
+  "cardId" : "20261122-petroleo",
+  "slug" : "petroleo-como-afeta-seus-investimentos",
+  "status" : "PUBLICADO",
+  "title" : "Petróleo: preço, produção e o efeito nos seus investimentos",
+  "createdAt" : "2026-11-22T17:39:57.883566284Z",
+  "publishedAt" : "2026-11-22T17:39:57.883566284Z",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/petroleo-como-afeta-seus-investimentos.html",
+  "reasons" : [ ]
+}, {
+  "topicId" : "ouro",
+  "cardId" : "20261122-ouro",
+  "slug" : "ouro-guia-completo-e-como-afeta-seus-investimentos",
+  "status" : "REJEITADO",
+  "title" : "Ouro: guia completo e como afeta seus investimentos",
+  "createdAt" : "2026-11-22T17:39:57.883566284Z",
+  "publishedAt" : null,
+  "url" : null,
+  "reasons" : [ "6-revisao: \"O Banco Central do Brasil registrou 5,544 mil onças troy de ouro nas reservas internacionais em outubro de 2026\": Número com formatação incorreta: os dados indicam 5.544 mil onças troy (p…" ]
 }, {
   "topicId" : "ipo-ofertas",
   "cardId" : "20261122-ipo-ofertas",
@@ -509,15 +559,45 @@
   "url" : "/calculadora-juros-compostos/noticias/2026/11/ipos-e-ofertas-na-bolsa-entenda-o-movimento-de-2026.html",
   "reasons" : [ ]
 }, {
-  "topicId" : "ibovespa",
-  "cardId" : "20261122-ibovespa",
-  "slug" : "ibovespa-guia-completo-e-como-afeta-seus-investimentos",
+  "topicId" : "china",
+  "cardId" : "20261122-china",
+  "slug" : "china-e-economia-chinesa-o-que-importa-para-o-investidor",
+  "status" : "REJEITADO",
+  "title" : "China e economia chinesa: o que importa para o investidor",
+  "createdAt" : "2026-11-22T17:39:57.883566284Z",
+  "publishedAt" : null,
+  "url" : null,
+  "reasons" : [ "2-numeros: números sem lastro nos dados: 400" ]
+}, {
+  "topicId" : "bce",
+  "cardId" : "20261122-bce",
+  "slug" : "banco-central-europeu-guia-juros-euro-impactos-brasil",
   "status" : "PUBLICADO",
-  "title" : "Ibovespa: guia completo e como afeta seus investimentos",
+  "title" : "Banco Central Europeu: entenda juros, euro e impactos no Brasil",
   "createdAt" : "2026-11-22T17:39:57.883566284Z",
   "publishedAt" : "2026-11-22T17:39:57.883566284Z",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/ibovespa-guia-completo-e-como-afeta-seus-investimentos.html",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/banco-central-europeu-guia-juros-euro-impactos-brasil.html",
   "reasons" : [ ]
+}, {
+  "topicId" : "wall-street",
+  "cardId" : "20261122-wall-street",
+  "slug" : "sp-500-nasdaq-juros-eua-afeta-b3",
+  "status" : "PUBLICADO",
+  "title" : "S&P 500, Nasdaq e juros nos EUA: como isso afeta a B3",
+  "createdAt" : "2026-11-22T17:39:57.883566284Z",
+  "publishedAt" : "2026-11-22T17:39:57.883566284Z",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/sp-500-nasdaq-juros-eua-afeta-b3.html",
+  "reasons" : [ ]
+}, {
+  "topicId" : "inflacao-global",
+  "cardId" : "20261122-inflacao-global",
+  "slug" : "inflacao-nos-eua-e-no-mundo-impactos-ibovespa-dolar",
+  "status" : "REJEITADO",
+  "title" : "Inflação nos EUA e no mundo: impactos para Ibovespa e dólar",
+  "createdAt" : "2026-11-22T17:39:57.883566284Z",
+  "publishedAt" : null,
+  "url" : null,
+  "reasons" : [ "2-numeros: números sem lastro nos dados: 3,75, 4,00" ]
 }, {
   "topicId" : "dividendos",
   "cardId" : "20261122-dividendos",
@@ -549,15 +629,15 @@
   "url" : "/calculadora-juros-compostos/noticias/2026/11/bitcoin-criptomoedas-guia-investidor.html",
   "reasons" : [ ]
 }, {
-  "topicId" : "inflacao-global",
-  "cardId" : "20261122-inflacao-global",
-  "slug" : "inflacao-nos-eua-e-no-mundo-impactos-ibovespa-dolar",
-  "status" : "REJEITADO",
-  "title" : "Inflação nos EUA e no mundo: impactos para Ibovespa e dólar",
+  "topicId" : "ibovespa",
+  "cardId" : "20261122-ibovespa",
+  "slug" : "ibovespa-guia-completo-e-como-afeta-seus-investimentos",
+  "status" : "PUBLICADO",
+  "title" : "Ibovespa: guia completo e como afeta seus investimentos",
   "createdAt" : "2026-11-22T17:39:57.883566284Z",
-  "publishedAt" : null,
-  "url" : null,
-  "reasons" : [ "2-numeros: números sem lastro nos dados: 3,75, 4,00" ]
+  "publishedAt" : "2026-11-22T17:39:57.883566284Z",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/ibovespa-guia-completo-e-como-afeta-seus-investimentos.html",
+  "reasons" : [ ]
 }, {
   "topicId" : "petrobras",
   "cardId" : "20261122-petrobras",
@@ -568,86 +648,6 @@
   "publishedAt" : "2026-11-22T17:39:57.883566284Z",
   "url" : "/calculadora-juros-compostos/noticias/2026/11/petrobras-plano-us-115-bi-dividendos.html",
   "reasons" : [ ]
-}, {
-  "topicId" : "petroleo",
-  "cardId" : "20261122-petroleo",
-  "slug" : "petroleo-como-afeta-seus-investimentos",
-  "status" : "PUBLICADO",
-  "title" : "Petróleo: preço, produção e o efeito nos seus investimentos",
-  "createdAt" : "2026-11-22T17:39:57.883566284Z",
-  "publishedAt" : "2026-11-22T17:39:57.883566284Z",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/petroleo-como-afeta-seus-investimentos.html",
-  "reasons" : [ ]
-}, {
-  "topicId" : "ouro",
-  "cardId" : "20261122-ouro",
-  "slug" : "ouro-guia-completo-e-como-afeta-seus-investimentos",
-  "status" : "REJEITADO",
-  "title" : "Ouro: guia completo e como afeta seus investimentos",
-  "createdAt" : "2026-11-22T17:39:57.883566284Z",
-  "publishedAt" : null,
-  "url" : null,
-  "reasons" : [ "6-revisao: \"O Banco Central do Brasil registrou 5,544 mil onças troy de ouro nas reservas internacionais em outubro de 2026\": Número com formatação incorreta: os dados indicam 5.544 mil onças troy (p…" ]
-}, {
-  "topicId" : "china",
-  "cardId" : "20261122-china",
-  "slug" : "china-e-economia-chinesa-o-que-importa-para-o-investidor",
-  "status" : "REJEITADO",
-  "title" : "China e economia chinesa: o que importa para o investidor",
-  "createdAt" : "2026-11-22T17:39:57.883566284Z",
-  "publishedAt" : null,
-  "url" : null,
-  "reasons" : [ "2-numeros: números sem lastro nos dados: 400" ]
-}, {
-  "topicId" : "ia-bolha",
-  "cardId" : "20261122-ia-bolha",
-  "slug" : "acoes-ia-big-techs-rali-impacto-investidor",
-  "status" : "REJEITADO",
-  "title" : "Ações de IA e big techs: o rali e o que ele muda no seu bolso",
-  "createdAt" : "2026-11-22T17:39:57.883566284Z",
-  "publishedAt" : null,
-  "url" : null,
-  "reasons" : [ "2-numeros: números sem lastro nos dados: 3,75" ]
-}, {
-  "topicId" : "wall-street",
-  "cardId" : "20261122-wall-street",
-  "slug" : "sp-500-nasdaq-juros-eua-afeta-b3",
-  "status" : "PUBLICADO",
-  "title" : "S&P 500, Nasdaq e juros nos EUA: como isso afeta a B3",
-  "createdAt" : "2026-11-22T17:39:57.883566284Z",
-  "publishedAt" : "2026-11-22T17:39:57.883566284Z",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/sp-500-nasdaq-juros-eua-afeta-b3.html",
-  "reasons" : [ ]
-}, {
-  "topicId" : "fed",
-  "cardId" : "20261122-fed",
-  "slug" : "fed-juros-eua-efeitos-investimentos",
-  "status" : "REJEITADO",
-  "title" : "Fed e juros nos EUA: guia e efeitos nos investimentos",
-  "createdAt" : "2026-11-22T17:39:57.883566284Z",
-  "publishedAt" : null,
-  "url" : null,
-  "reasons" : [ "6-revisao: \"O mercado de apostas Kalshi precificava 89,1% de chance de elevação em novembro de 2026\": A chance de elevação refere-se à reunião de dezembro de 2026, conforme a notícia da EconoTimes e …" ]
-}, {
-  "topicId" : "bce",
-  "cardId" : "20261122-bce",
-  "slug" : "banco-central-europeu-guia-juros-euro-impactos-brasil",
-  "status" : "PUBLICADO",
-  "title" : "Banco Central Europeu: entenda juros, euro e impactos no Brasil",
-  "createdAt" : "2026-11-22T17:39:57.883566284Z",
-  "publishedAt" : "2026-11-22T17:39:57.883566284Z",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/banco-central-europeu-guia-juros-euro-impactos-brasil.html",
-  "reasons" : [ ]
-}, {
-  "topicId" : "recessao",
-  "cardId" : "20261122-recessao",
-  "slug" : "pib-brasileiro-desacelera-america-latina-recessao",
-  "status" : "REJEITADO",
-  "title" : "PIB brasileiro desacelera e América Latina vê riscos de recessão",
-  "createdAt" : "2026-11-22T17:39:57.883566284Z",
-  "publishedAt" : null,
-  "url" : null,
-  "reasons" : [ "1-estrutura: 664 palavras (aceito: 700 a 1100)" ]
 }, {
   "topicId" : "ipo-ofertas",
   "cardId" : "20261122-ipo-ofertas",
@@ -669,16 +669,6 @@
   "url" : null,
   "reasons" : [ "2-numeros: números sem lastro nos dados: 247" ]
 }, {
-  "topicId" : "china",
-  "cardId" : "20261122-china",
-  "slug" : "china-economia-chinesa-investimentos",
-  "status" : "REJEITADO",
-  "title" : "China: como a economia chinesa afeta seus investimentos",
-  "createdAt" : "2026-11-22T16:32:59.201762267Z",
-  "publishedAt" : null,
-  "url" : null,
-  "reasons" : [ "6-revisao: \"Um deles é a deflação persistente: a inflação média de 0% em 2025 mostra que a demanda interna ainda não recuperou força total.\": O dado do FMI indica inflação média de 0% em 2025, o que …" ]
-}, {
   "topicId" : "guerra",
   "cardId" : "20261122-guerra",
   "slug" : "guerras-e-conflitos-como-afetam-seus-investimentos",
@@ -688,6 +678,16 @@
   "publishedAt" : "2026-11-22T17:05:25.820399257Z",
   "url" : "/calculadora-juros-compostos/noticias/2026/11/guerras-e-conflitos-como-afetam-seus-investimentos.html",
   "reasons" : [ ]
+}, {
+  "topicId" : "china",
+  "cardId" : "20261122-china",
+  "slug" : "china-economia-chinesa-investimentos",
+  "status" : "REJEITADO",
+  "title" : "China: como a economia chinesa afeta seus investimentos",
+  "createdAt" : "2026-11-22T16:32:59.201762267Z",
+  "publishedAt" : null,
+  "url" : null,
+  "reasons" : [ "6-revisao: \"Um deles é a deflação persistente: a inflação média de 0% em 2025 mostra que a demanda interna ainda não recuperou força total.\": O dado do FMI indica inflação média de 0% em 2025, o que …" ]
 }, {
   "topicId" : "china",
   "cardId" : "20261122-china",

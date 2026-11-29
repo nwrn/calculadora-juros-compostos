@@ -1,4 +1,11 @@
 [ {
+  "topicId" : "ia-bolha",
+  "slug" : "acoes-de-ia-e-big-techs-rali-perde-folego",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/acoes-de-ia-e-big-techs-rali-perde-folego.html",
+  "title" : "Ações de IA e big techs: por que o rali perdeu fôlego",
+  "category" : "MACRO_GLOBAL",
+  "publishedAt" : "2026-11-25T19:56:07.340262239Z"
+}, {
   "topicId" : "ipo-ofertas",
   "slug" : "ipos-e-ofertas-na-bolsa-dados-2025-2026",
   "url" : "/calculadora-juros-compostos/noticias/2026/11/ipos-e-ofertas-na-bolsa-dados-2025-2026.html",
@@ -13,19 +20,19 @@
   "category" : "MACRO_GLOBAL",
   "publishedAt" : "2026-11-25T19:56:07.340262239Z"
 }, {
-  "topicId" : "ia-bolha",
-  "slug" : "acoes-de-ia-e-big-techs-rali-perde-folego",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/acoes-de-ia-e-big-techs-rali-perde-folego.html",
-  "title" : "Ações de IA e big techs: por que o rali perdeu fôlego",
-  "category" : "MACRO_GLOBAL",
-  "publishedAt" : "2026-11-25T19:56:07.340262239Z"
-}, {
   "topicId" : "bradesco",
   "slug" : "bradesco-ceo-ajuste-fiscal-lucro-3t26-bbdc4",
   "url" : "/calculadora-juros-compostos/noticias/2026/11/bradesco-ceo-ajuste-fiscal-lucro-3t26-bbdc4.html",
   "title" : "Bradesco: CEO cobra ajuste fiscal e lucro de R$ 7,11 bi no 3T26",
   "category" : "ACOES",
   "publishedAt" : "2026-11-24T17:19:53.457767709Z"
+}, {
+  "topicId" : "wall-street",
+  "slug" : "wall-street-cai-nvidia-ia-impacto-ibovespa",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/wall-street-cai-nvidia-ia-impacto-ibovespa.html",
+  "title" : "Wall Street cai com Nvidia e IA: o que muda no Ibovespa",
+  "category" : "MACRO_GLOBAL",
+  "publishedAt" : "2026-11-24T16:15:12.107420798Z"
 }, {
   "topicId" : "dividendos",
   "slug" : "dividendos-petrobras-irrf-jcp-data-com",
@@ -34,12 +41,12 @@
   "category" : "MERCADO_BR",
   "publishedAt" : "2026-11-24T16:15:12.107420798Z"
 }, {
-  "topicId" : "wall-street",
-  "slug" : "wall-street-cai-nvidia-ia-impacto-ibovespa",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/wall-street-cai-nvidia-ia-impacto-ibovespa.html",
-  "title" : "Wall Street cai com Nvidia e IA: o que muda no Ibovespa",
-  "category" : "MACRO_GLOBAL",
-  "publishedAt" : "2026-11-24T16:15:12.107420798Z"
+  "topicId" : "bitcoin",
+  "slug" : "bitcoin-pf-lavagem-regras-bcb-nivel-us-90-mil",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/bitcoin-pf-lavagem-regras-bcb-nivel-us-90-mil.html",
+  "title" : "Bitcoin: PF mira lavagem, BCB aperta regras e os US$ 90 mil",
+  "category" : "CRIPTO",
+  "publishedAt" : "2026-11-24T13:35:38.688974507Z"
 }, {
   "topicId" : "ifix",
   "slug" : "ifix-fundos-imobiliarios-dividendos",
@@ -53,13 +60,6 @@
   "url" : "/calculadora-juros-compostos/noticias/2026/11/ipos-e-ofertas-na-bolsa-compass-follow-ons-regime-facil.html",
   "title" : "IPOs e ofertas na bolsa: Compass, follow-ons e o que muda",
   "category" : "ACOES",
-  "publishedAt" : "2026-11-24T13:35:38.688974507Z"
-}, {
-  "topicId" : "bitcoin",
-  "slug" : "bitcoin-pf-lavagem-regras-bcb-nivel-us-90-mil",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/bitcoin-pf-lavagem-regras-bcb-nivel-us-90-mil.html",
-  "title" : "Bitcoin: PF mira lavagem, BCB aperta regras e os US$ 90 mil",
-  "category" : "CRIPTO",
   "publishedAt" : "2026-11-24T13:35:38.688974507Z"
 }, {
   "topicId" : "boj",
@@ -90,6 +90,20 @@
   "category" : "ACOES",
   "publishedAt" : "2026-11-24T00:05:01.052901491Z"
 }, {
+  "topicId" : "petrobras",
+  "slug" : "petrobras-cai-3-petroleo-braskem-plano-de-negocios",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/petrobras-cai-3-petroleo-braskem-plano-de-negocios.html",
+  "title" : "Petrobras cai mais de 3%: petróleo, Braskem e plano de negócios",
+  "category" : "ACOES",
+  "publishedAt" : "2026-11-23T22:46:15.970328946Z"
+}, {
+  "topicId" : "dolar",
+  "slug" : "dolar-testa-r-6-fecha-em-queda-e-o-que-muda-no-bolso",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/dolar-testa-r-6-fecha-em-queda-e-o-que-muda-no-bolso.html",
+  "title" : "Dólar testa R$ 6, fecha em queda e o que isso muda no seu bolso",
+  "category" : "MERCADO_BR",
+  "publishedAt" : "2026-11-23T22:46:15.970328946Z"
+}, {
   "topicId" : "guerra",
   "slug" : "guerras-e-conflitos-impacto-petr4-prio3",
   "url" : "/calculadora-juros-compostos/noticias/2026/11/guerras-e-conflitos-impacto-petr4-prio3.html",
@@ -102,20 +116,6 @@
   "url" : "/calculadora-juros-compostos/noticias/2026/11/agronegocio-e-soja-safra-2026-e-investimentos.html",
   "title" : "Agronegócio e soja: guia da safra recorde e dos investimentos",
   "category" : "COMMODITIES",
-  "publishedAt" : "2026-11-23T22:46:15.970328946Z"
-}, {
-  "topicId" : "dolar",
-  "slug" : "dolar-testa-r-6-fecha-em-queda-e-o-que-muda-no-bolso",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/dolar-testa-r-6-fecha-em-queda-e-o-que-muda-no-bolso.html",
-  "title" : "Dólar testa R$ 6, fecha em queda e o que isso muda no seu bolso",
-  "category" : "MERCADO_BR",
-  "publishedAt" : "2026-11-23T22:46:15.970328946Z"
-}, {
-  "topicId" : "petrobras",
-  "slug" : "petrobras-cai-3-petroleo-braskem-plano-de-negocios",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/petrobras-cai-3-petroleo-braskem-plano-de-negocios.html",
-  "title" : "Petrobras cai mais de 3%: petróleo, Braskem e plano de negócios",
-  "category" : "ACOES",
   "publishedAt" : "2026-11-23T22:46:15.970328946Z"
 }, {
   "topicId" : "sancoes",
@@ -153,10 +153,17 @@
   "category" : "MACRO_GLOBAL",
   "publishedAt" : "2026-11-22T21:50:04.803600556Z"
 }, {
-  "topicId" : "recessao",
-  "slug" : "pib-desacelera-recessao-america-latina-pressiona-b3",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/pib-desacelera-recessao-america-latina-pressiona-b3.html",
-  "title" : "PIB desacelera e recessão na América Latina pressiona a B3",
+  "topicId" : "dividendos",
+  "slug" : "dividendos-guia-completo-e-como-afeta-seus-investimentos-2",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/dividendos-guia-completo-e-como-afeta-seus-investimentos-2.html",
+  "title" : "Dividendos: guia completo e como afeta seus investimentos",
+  "category" : "MERCADO_BR",
+  "publishedAt" : "2026-11-22T21:12:08.337431274Z"
+}, {
+  "topicId" : "inflacao-global",
+  "slug" : "inflacao-nos-eua-e-no-mundo-entenda-efeitos-b3-dolar",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/inflacao-nos-eua-e-no-mundo-entenda-efeitos-b3-dolar.html",
+  "title" : "Inflação nos EUA e no mundo: entenda os efeitos para B3 e dólar",
   "category" : "MACRO_GLOBAL",
   "publishedAt" : "2026-11-22T21:12:08.337431274Z"
 }, {
@@ -167,19 +174,19 @@
   "category" : "MACRO_GLOBAL",
   "publishedAt" : "2026-11-22T21:12:08.337431274Z"
 }, {
-  "topicId" : "inflacao-global",
-  "slug" : "inflacao-nos-eua-e-no-mundo-entenda-efeitos-b3-dolar",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/inflacao-nos-eua-e-no-mundo-entenda-efeitos-b3-dolar.html",
-  "title" : "Inflação nos EUA e no mundo: entenda os efeitos para B3 e dólar",
+  "topicId" : "recessao",
+  "slug" : "pib-desacelera-recessao-america-latina-pressiona-b3",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/pib-desacelera-recessao-america-latina-pressiona-b3.html",
+  "title" : "PIB desacelera e recessão na América Latina pressiona a B3",
   "category" : "MACRO_GLOBAL",
   "publishedAt" : "2026-11-22T21:12:08.337431274Z"
 }, {
-  "topicId" : "dividendos",
-  "slug" : "dividendos-guia-completo-e-como-afeta-seus-investimentos-2",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/dividendos-guia-completo-e-como-afeta-seus-investimentos-2.html",
-  "title" : "Dividendos: guia completo e como afeta seus investimentos",
-  "category" : "MERCADO_BR",
-  "publishedAt" : "2026-11-22T21:12:08.337431274Z"
+  "topicId" : "petroleo",
+  "slug" : "petroleo-como-afeta-seus-investimentos",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/petroleo-como-afeta-seus-investimentos.html",
+  "title" : "Petróleo: preço, produção e o efeito nos seus investimentos",
+  "category" : "COMMODITIES",
+  "publishedAt" : "2026-11-22T17:39:57.883566284Z"
 }, {
   "topicId" : "ipo-ofertas",
   "slug" : "ipos-e-ofertas-na-bolsa-entenda-o-movimento-de-2026",
@@ -188,32 +195,11 @@
   "category" : "ACOES",
   "publishedAt" : "2026-11-22T17:39:57.883566284Z"
 }, {
-  "topicId" : "ibovespa",
-  "slug" : "ibovespa-guia-completo-e-como-afeta-seus-investimentos",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/ibovespa-guia-completo-e-como-afeta-seus-investimentos.html",
-  "title" : "Ibovespa: guia completo e como afeta seus investimentos",
-  "category" : "MERCADO_BR",
-  "publishedAt" : "2026-11-22T17:39:57.883566284Z"
-}, {
-  "topicId" : "bitcoin",
-  "slug" : "bitcoin-criptomoedas-guia-investidor",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/bitcoin-criptomoedas-guia-investidor.html",
-  "title" : "Bitcoin e criptomoedas: guia do investidor brasileiro",
-  "category" : "CRIPTO",
-  "publishedAt" : "2026-11-22T17:39:57.883566284Z"
-}, {
-  "topicId" : "petrobras",
-  "slug" : "petrobras-plano-us-115-bi-dividendos",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/petrobras-plano-us-115-bi-dividendos.html",
-  "title" : "Petrobras: plano de US$ 115 bi e dividendos no radar",
-  "category" : "ACOES",
-  "publishedAt" : "2026-11-22T17:39:57.883566284Z"
-}, {
-  "topicId" : "petroleo",
-  "slug" : "petroleo-como-afeta-seus-investimentos",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/petroleo-como-afeta-seus-investimentos.html",
-  "title" : "Petróleo: preço, produção e o efeito nos seus investimentos",
-  "category" : "COMMODITIES",
+  "topicId" : "bce",
+  "slug" : "banco-central-europeu-guia-juros-euro-impactos-brasil",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/banco-central-europeu-guia-juros-euro-impactos-brasil.html",
+  "title" : "Banco Central Europeu: entenda juros, euro e impactos no Brasil",
+  "category" : "MACRO_GLOBAL",
   "publishedAt" : "2026-11-22T17:39:57.883566284Z"
 }, {
   "topicId" : "wall-street",
@@ -223,11 +209,25 @@
   "category" : "MACRO_GLOBAL",
   "publishedAt" : "2026-11-22T17:39:57.883566284Z"
 }, {
-  "topicId" : "bce",
-  "slug" : "banco-central-europeu-guia-juros-euro-impactos-brasil",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/banco-central-europeu-guia-juros-euro-impactos-brasil.html",
-  "title" : "Banco Central Europeu: entenda juros, euro e impactos no Brasil",
-  "category" : "MACRO_GLOBAL",
+  "topicId" : "bitcoin",
+  "slug" : "bitcoin-criptomoedas-guia-investidor",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/bitcoin-criptomoedas-guia-investidor.html",
+  "title" : "Bitcoin e criptomoedas: guia do investidor brasileiro",
+  "category" : "CRIPTO",
+  "publishedAt" : "2026-11-22T17:39:57.883566284Z"
+}, {
+  "topicId" : "ibovespa",
+  "slug" : "ibovespa-guia-completo-e-como-afeta-seus-investimentos",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/ibovespa-guia-completo-e-como-afeta-seus-investimentos.html",
+  "title" : "Ibovespa: guia completo e como afeta seus investimentos",
+  "category" : "MERCADO_BR",
+  "publishedAt" : "2026-11-22T17:39:57.883566284Z"
+}, {
+  "topicId" : "petrobras",
+  "slug" : "petrobras-plano-us-115-bi-dividendos",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/petrobras-plano-us-115-bi-dividendos.html",
+  "title" : "Petrobras: plano de US$ 115 bi e dividendos no radar",
+  "category" : "ACOES",
   "publishedAt" : "2026-11-22T17:39:57.883566284Z"
 }, {
   "topicId" : "guerra",
