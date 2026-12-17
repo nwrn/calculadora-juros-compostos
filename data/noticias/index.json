@@ -1,9 +1,9 @@
 [ {
-  "topicId" : "ia-bolha",
-  "slug" : "acoes-de-ia-e-big-techs-rali-perde-folego",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/acoes-de-ia-e-big-techs-rali-perde-folego.html",
-  "title" : "Ações de IA e big techs: por que o rali perdeu fôlego",
-  "category" : "MACRO_GLOBAL",
+  "topicId" : "ipo-ofertas",
+  "slug" : "ipos-e-ofertas-na-bolsa-dados-2025-2026",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/ipos-e-ofertas-na-bolsa-dados-2025-2026.html",
+  "title" : "IPOs e ofertas na bolsa: o que os dados de 2025 e 2026 mostram",
+  "category" : "ACOES",
   "publishedAt" : "2026-11-25T19:56:07.340262239Z"
 }, {
   "topicId" : "recessao",
@@ -13,11 +13,11 @@
   "category" : "MACRO_GLOBAL",
   "publishedAt" : "2026-11-25T19:56:07.340262239Z"
 }, {
-  "topicId" : "ipo-ofertas",
-  "slug" : "ipos-e-ofertas-na-bolsa-dados-2025-2026",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/ipos-e-ofertas-na-bolsa-dados-2025-2026.html",
-  "title" : "IPOs e ofertas na bolsa: o que os dados de 2025 e 2026 mostram",
-  "category" : "ACOES",
+  "topicId" : "ia-bolha",
+  "slug" : "acoes-de-ia-e-big-techs-rali-perde-folego",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/acoes-de-ia-e-big-techs-rali-perde-folego.html",
+  "title" : "Ações de IA e big techs: por que o rali perdeu fôlego",
+  "category" : "MACRO_GLOBAL",
   "publishedAt" : "2026-11-25T19:56:07.340262239Z"
 }, {
   "topicId" : "bradesco",
@@ -27,13 +27,6 @@
   "category" : "ACOES",
   "publishedAt" : "2026-11-24T17:19:53.457767709Z"
 }, {
-  "topicId" : "wall-street",
-  "slug" : "wall-street-cai-nvidia-ia-impacto-ibovespa",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/wall-street-cai-nvidia-ia-impacto-ibovespa.html",
-  "title" : "Wall Street cai com Nvidia e IA: o que muda no Ibovespa",
-  "category" : "MACRO_GLOBAL",
-  "publishedAt" : "2026-11-24T16:15:12.107420798Z"
-}, {
   "topicId" : "dividendos",
   "slug" : "dividendos-petrobras-irrf-jcp-data-com",
   "url" : "/calculadora-juros-compostos/noticias/2026/11/dividendos-petrobras-irrf-jcp-data-com.html",
@@ -41,11 +34,18 @@
   "category" : "MERCADO_BR",
   "publishedAt" : "2026-11-24T16:15:12.107420798Z"
 }, {
-  "topicId" : "bitcoin",
-  "slug" : "bitcoin-pf-lavagem-regras-bcb-nivel-us-90-mil",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/bitcoin-pf-lavagem-regras-bcb-nivel-us-90-mil.html",
-  "title" : "Bitcoin: PF mira lavagem, BCB aperta regras e os US$ 90 mil",
-  "category" : "CRIPTO",
+  "topicId" : "wall-street",
+  "slug" : "wall-street-cai-nvidia-ia-impacto-ibovespa",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/wall-street-cai-nvidia-ia-impacto-ibovespa.html",
+  "title" : "Wall Street cai com Nvidia e IA: o que muda no Ibovespa",
+  "category" : "MACRO_GLOBAL",
+  "publishedAt" : "2026-11-24T16:15:12.107420798Z"
+}, {
+  "topicId" : "ifix",
+  "slug" : "ifix-fundos-imobiliarios-dividendos",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/ifix-fundos-imobiliarios-dividendos.html",
+  "title" : "IFIX: fundos imobiliários, dividendos e o que olhar agora",
+  "category" : "FII",
   "publishedAt" : "2026-11-24T13:35:38.688974507Z"
 }, {
   "topicId" : "ipo-ofertas",
@@ -55,11 +55,11 @@
   "category" : "ACOES",
   "publishedAt" : "2026-11-24T13:35:38.688974507Z"
 }, {
-  "topicId" : "ifix",
-  "slug" : "ifix-fundos-imobiliarios-dividendos",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/ifix-fundos-imobiliarios-dividendos.html",
-  "title" : "IFIX: fundos imobiliários, dividendos e o que olhar agora",
-  "category" : "FII",
+  "topicId" : "bitcoin",
+  "slug" : "bitcoin-pf-lavagem-regras-bcb-nivel-us-90-mil",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/bitcoin-pf-lavagem-regras-bcb-nivel-us-90-mil.html",
+  "title" : "Bitcoin: PF mira lavagem, BCB aperta regras e os US$ 90 mil",
+  "category" : "CRIPTO",
   "publishedAt" : "2026-11-24T13:35:38.688974507Z"
 }, {
   "topicId" : "boj",
@@ -90,6 +90,20 @@
   "category" : "ACOES",
   "publishedAt" : "2026-11-24T00:05:01.052901491Z"
 }, {
+  "topicId" : "guerra",
+  "slug" : "guerras-e-conflitos-impacto-petr4-prio3",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/guerras-e-conflitos-impacto-petr4-prio3.html",
+  "title" : "Guerras e conflitos: o que muda para PETR4 e PRIO3",
+  "category" : "GEOPOLITICA",
+  "publishedAt" : "2026-11-23T22:46:15.970328946Z"
+}, {
+  "topicId" : "agro",
+  "slug" : "agronegocio-e-soja-safra-2026-e-investimentos",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/agronegocio-e-soja-safra-2026-e-investimentos.html",
+  "title" : "Agronegócio e soja: guia da safra recorde e dos investimentos",
+  "category" : "COMMODITIES",
+  "publishedAt" : "2026-11-23T22:46:15.970328946Z"
+}, {
   "topicId" : "dolar",
   "slug" : "dolar-testa-r-6-fecha-em-queda-e-o-que-muda-no-bolso",
   "url" : "/calculadora-juros-compostos/noticias/2026/11/dolar-testa-r-6-fecha-em-queda-e-o-que-muda-no-bolso.html",
@@ -104,20 +118,6 @@
   "category" : "ACOES",
   "publishedAt" : "2026-11-23T22:46:15.970328946Z"
 }, {
-  "topicId" : "agro",
-  "slug" : "agronegocio-e-soja-safra-2026-e-investimentos",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/agronegocio-e-soja-safra-2026-e-investimentos.html",
-  "title" : "Agronegócio e soja: guia da safra recorde e dos investimentos",
-  "category" : "COMMODITIES",
-  "publishedAt" : "2026-11-23T22:46:15.970328946Z"
-}, {
-  "topicId" : "guerra",
-  "slug" : "guerras-e-conflitos-impacto-petr4-prio3",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/guerras-e-conflitos-impacto-petr4-prio3.html",
-  "title" : "Guerras e conflitos: o que muda para PETR4 e PRIO3",
-  "category" : "GEOPOLITICA",
-  "publishedAt" : "2026-11-23T22:46:15.970328946Z"
-}, {
   "topicId" : "sancoes",
   "slug" : "sancoes-economicas-ira-russia-petroleo-petr4",
   "url" : "/calculadora-juros-compostos/noticias/2026/11/sancoes-economicas-ira-russia-petroleo-petr4.html",
@@ -125,18 +125,18 @@
   "category" : "GEOPOLITICA",
   "publishedAt" : "2026-11-23T18:29:05.020506085Z"
 }, {
-  "topicId" : "fed",
-  "slug" : "fed-juros-eua-guia-completo-efeitos-investimentos-2",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/fed-juros-eua-guia-completo-efeitos-investimentos-2.html",
-  "title" : "Fed e juros nos EUA: guia completo e efeitos nos investimentos",
-  "category" : "MACRO_GLOBAL",
-  "publishedAt" : "2026-11-22T22:06:56.343812597Z"
-}, {
   "topicId" : "eleicoes",
   "slug" : "eleicoes-risco-politico-como-afeta-investimentos",
   "url" : "/calculadora-juros-compostos/noticias/2026/11/eleicoes-risco-politico-como-afeta-investimentos.html",
   "title" : "Eleições e risco político: como afeta seus investimentos",
   "category" : "GEOPOLITICA",
+  "publishedAt" : "2026-11-22T22:06:56.343812597Z"
+}, {
+  "topicId" : "fed",
+  "slug" : "fed-juros-eua-guia-completo-efeitos-investimentos-2",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/fed-juros-eua-guia-completo-efeitos-investimentos-2.html",
+  "title" : "Fed e juros nos EUA: guia completo e efeitos nos investimentos",
+  "category" : "MACRO_GLOBAL",
   "publishedAt" : "2026-11-22T22:06:56.343812597Z"
 }, {
   "topicId" : "tarifas",
@@ -160,13 +160,6 @@
   "category" : "MACRO_GLOBAL",
   "publishedAt" : "2026-11-22T21:12:08.337431274Z"
 }, {
-  "topicId" : "dividendos",
-  "slug" : "dividendos-guia-completo-e-como-afeta-seus-investimentos-2",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/dividendos-guia-completo-e-como-afeta-seus-investimentos-2.html",
-  "title" : "Dividendos: guia completo e como afeta seus investimentos",
-  "category" : "MERCADO_BR",
-  "publishedAt" : "2026-11-22T21:12:08.337431274Z"
-}, {
   "topicId" : "ia-bolha",
   "slug" : "acoes-ia-big-techs-como-afetam-investimentos",
   "url" : "/calculadora-juros-compostos/noticias/2026/11/acoes-ia-big-techs-como-afetam-investimentos.html",
@@ -181,19 +174,12 @@
   "category" : "MACRO_GLOBAL",
   "publishedAt" : "2026-11-22T21:12:08.337431274Z"
 }, {
-  "topicId" : "bce",
-  "slug" : "banco-central-europeu-guia-juros-euro-impactos-brasil",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/banco-central-europeu-guia-juros-euro-impactos-brasil.html",
-  "title" : "Banco Central Europeu: entenda juros, euro e impactos no Brasil",
-  "category" : "MACRO_GLOBAL",
-  "publishedAt" : "2026-11-22T17:39:57.883566284Z"
-}, {
-  "topicId" : "bitcoin",
-  "slug" : "bitcoin-criptomoedas-guia-investidor",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/bitcoin-criptomoedas-guia-investidor.html",
-  "title" : "Bitcoin e criptomoedas: guia do investidor brasileiro",
-  "category" : "CRIPTO",
-  "publishedAt" : "2026-11-22T17:39:57.883566284Z"
+  "topicId" : "dividendos",
+  "slug" : "dividendos-guia-completo-e-como-afeta-seus-investimentos-2",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/dividendos-guia-completo-e-como-afeta-seus-investimentos-2.html",
+  "title" : "Dividendos: guia completo e como afeta seus investimentos",
+  "category" : "MERCADO_BR",
+  "publishedAt" : "2026-11-22T21:12:08.337431274Z"
 }, {
   "topicId" : "ipo-ofertas",
   "slug" : "ipos-e-ofertas-na-bolsa-entenda-o-movimento-de-2026",
@@ -209,11 +195,25 @@
   "category" : "MERCADO_BR",
   "publishedAt" : "2026-11-22T17:39:57.883566284Z"
 }, {
+  "topicId" : "bitcoin",
+  "slug" : "bitcoin-criptomoedas-guia-investidor",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/bitcoin-criptomoedas-guia-investidor.html",
+  "title" : "Bitcoin e criptomoedas: guia do investidor brasileiro",
+  "category" : "CRIPTO",
+  "publishedAt" : "2026-11-22T17:39:57.883566284Z"
+}, {
   "topicId" : "petrobras",
   "slug" : "petrobras-plano-us-115-bi-dividendos",
   "url" : "/calculadora-juros-compostos/noticias/2026/11/petrobras-plano-us-115-bi-dividendos.html",
   "title" : "Petrobras: plano de US$ 115 bi e dividendos no radar",
   "category" : "ACOES",
+  "publishedAt" : "2026-11-22T17:39:57.883566284Z"
+}, {
+  "topicId" : "petroleo",
+  "slug" : "petroleo-como-afeta-seus-investimentos",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/petroleo-como-afeta-seus-investimentos.html",
+  "title" : "Petróleo: preço, produção e o efeito nos seus investimentos",
+  "category" : "COMMODITIES",
   "publishedAt" : "2026-11-22T17:39:57.883566284Z"
 }, {
   "topicId" : "wall-street",
@@ -223,11 +223,11 @@
   "category" : "MACRO_GLOBAL",
   "publishedAt" : "2026-11-22T17:39:57.883566284Z"
 }, {
-  "topicId" : "petroleo",
-  "slug" : "petroleo-como-afeta-seus-investimentos",
-  "url" : "/calculadora-juros-compostos/noticias/2026/11/petroleo-como-afeta-seus-investimentos.html",
-  "title" : "Petróleo: preço, produção e o efeito nos seus investimentos",
-  "category" : "COMMODITIES",
+  "topicId" : "bce",
+  "slug" : "banco-central-europeu-guia-juros-euro-impactos-brasil",
+  "url" : "/calculadora-juros-compostos/noticias/2026/11/banco-central-europeu-guia-juros-euro-impactos-brasil.html",
+  "title" : "Banco Central Europeu: entenda juros, euro e impactos no Brasil",
+  "category" : "MACRO_GLOBAL",
   "publishedAt" : "2026-11-22T17:39:57.883566284Z"
 }, {
   "topicId" : "guerra",
